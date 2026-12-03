@@ -1,0 +1,6 @@
+node_modules/
+.env
+.coupon-usage.json
+.coupon-usage.json.tmp
+.coupon-hash-secret
+npm-debug.log*
